@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Colors - Neutral scale (12-step) */
+    --neutral-1: 220 15% 8%;
+    --neutral-2: 220 13% 10%;
+    --neutral-3: 220 12% 13%;
+    --neutral-4: 220 11% 16%;
+    --neutral-5: 220 10% 19%;
+    --neutral-6: 220 10% 23%;
+    --neutral-7: 220 9% 28%;
+    --neutral-8: 220 8% 35%;
+    --neutral-9: 220 7% 45%;
+    --neutral-10: 220 6% 55%;
+    --neutral-11: 220 5% 70%;
+    --neutral-12: 220 4% 92%;
+
+    /* Brand scale (blue-violet) */
+    --brand-1: 250 70% 8%;
+    --brand-2: 250 68% 10%;
+    --brand-3: 250 65% 14%;
+    --brand-4: 250 63% 18%;
+    --brand-5: 250 60% 24%;
+    --brand-6: 250 58% 32%;
+    --brand-7: 250 56% 42%;
+    --brand-8: 250 55% 52%;
+    --brand-9: 250 75% 62%;
+    --brand-10: 250 80% 68%;
+    --brand-11: 250 85% 78%;
+    --brand-12: 250 90% 95%;
+
+    /* Semantic colors */
+    --success-1: 140 70% 8%;
+    --success-5: 140 60% 24%;
+    --success-9: 140 75% 48%;
+    --success-11: 140 85% 65%;
+
+    --warning-1: 40 70% 8%;
+    --warning-5: 40 80% 35%;
+    --warning-9: 40 95% 58%;
+    --warning-11: 40 95% 72%;
+
+    --danger-1: 0 70% 8%;
+    --danger-5: 0 70% 30%;
+    --danger-9: 0 80% 58%;
+    --danger-11: 0 85% 72%;
+
+    --info-1: 200 70% 8%;
+    --info-5: 200 60% 28%;
+    --info-9: 200 85% 55%;
+    --info-11: 200 90% 70%;
+
+    /* Chart palette */
+    --chart-1: 250 75% 62%;
+    --chart-2: 200 75% 55%;
+    --chart-3: 140 70% 50%;
+    --chart-4: 40 85% 58%;
+    --chart-5: 0 75% 58%;
+    --chart-6: 280 70% 60%;
+    --chart-7: 170 65% 50%;
+    --chart-8: 30 80% 55%;
+
+    /* Spacing */
+    --spacing-1: 0.25rem; /* 4px */
+    --spacing-2: 0.5rem;  /* 8px */
+    --spacing-3: 0.75rem; /* 12px */
+    --spacing-4: 1rem;    /* 16px */
+    --spacing-5: 1.25rem; /* 20px */
+    --spacing-6: 1.5rem;  /* 24px */
+    --spacing-8: 2rem;    /* 32px */
+    --spacing-10: 2.5rem; /* 40px */
+    --spacing-12: 3rem;   /* 48px */
+    --spacing-16: 4rem;   /* 64px */
+
+    /* Radius */
+    --radius-xs: 0.5rem;   /* 8px */
+    --radius-sm: 0.625rem; /* 10px */
+    --radius-md: 0.75rem;  /* 12px */
+    --radius-lg: 1rem;     /* 16px */
+    --radius-xl: 1.25rem;  /* 20px */
+
+    /* Shadows */
+    --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.15);
+    --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 1px 2px 0 rgba(0, 0, 0, 0.15);
+    --shadow-md: 0 4px 8px 0 rgba(0, 0, 0, 0.25), 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 8px 16px 0 rgba(0, 0, 0, 0.3), 0 4px 8px 0 rgba(0, 0, 0, 0.25);
+    --shadow-highlight-top: inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+    --shadow-highlight-bottom: inset 0 -1px 0 0 rgba(0, 0, 0, 0.35);
+
+    /* Focus ring */
+    --focus-ring: 0 0 0 2px hsla(var(--brand-9), 0.4);
+    --focus-ring-offset: 2px;
+
+    /* Background */
+    --background: var(--neutral-1);
+    --surface: var(--neutral-2);
+    --surface-raised: var(--neutral-3);
+    --border: hsla(var(--neutral-4), 0.4);
+    --border-hover: hsla(var(--neutral-5), 0.5);
+  }
+}
+
+@layer base {
+  body {
+    background: hsl(var(--background));
+    color: hsl(var(--neutral-12));
+    font-size: 14px;
+    line-height: 1.428;
+    font-weight: 500;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1 {
+    font-size: 24px;
+    line-height: 1.333;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+
+  h2 {
+    font-size: 18px;
+    line-height: 1.444;
+    font-weight: 650;
+    letter-spacing: -0.005em;
+  }
+
+  h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 600;
+  }
+
+  code, pre {
+    font-family: 'SF Mono', 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+}
+
+@layer utilities {
+  .text-secondary {
+    color: hsl(var(--neutral-11));
+    font-weight: 400;
+  }
+
+  .border-base {
+    border-color: hsl(var(--neutral-4) / 0.4);
+  }
+
+  .border-hover {
+    border-color: hsl(var(--neutral-5) / 0.5);
+  }
+
+  .shadow-button {
+    box-shadow: var(--shadow-sm), var(--shadow-highlight-top);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-md);
+  }
+
+  .bg-surface {
+    background-color: hsl(var(--surface));
+  }
+
+  .bg-surface-raised {
+    background-color: hsl(var(--surface-raised));
+  }
+}
